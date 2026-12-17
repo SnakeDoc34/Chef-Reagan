@@ -1,0 +1,242 @@
+[
+  {
+    "word": "should",
+    "heartPart": "oul",
+    "prefix": "sh",
+    "suffix": "d",
+    "distractors": [
+      "shood",
+      "could",
+      "shuld"
+    ],
+    "sentence": "We should wash our hands before baking."
+  },
+  {
+    "word": "could",
+    "heartPart": "oul",
+    "prefix": "c",
+    "suffix": "d",
+    "distractors": [
+      "cood",
+      "should",
+      "culd"
+    ],
+    "sentence": "She could smell the warm muffins."
+  },
+  {
+    "word": "would",
+    "heartPart": "oul",
+    "prefix": "w",
+    "suffix": "d",
+    "distractors": [
+      "wood",
+      "should",
+      "wuld"
+    ],
+    "sentence": "Would you like a berry pancake?"
+  },
+  {
+    "word": "there",
+    "heartPart": "ere",
+    "prefix": "th",
+    "suffix": "",
+    "distractors": [
+      "their",
+      "where",
+      "thare"
+    ],
+    "sentence": "Put the mixing bowl over there."
+  },
+  {
+    "word": "where",
+    "heartPart": "ere",
+    "prefix": "wh",
+    "suffix": "",
+    "distractors": [
+      "were",
+      "there",
+      "whare"
+    ],
+    "sentence": "Where did the wooden spoon go?"
+  },
+  {
+    "word": "were",
+    "heartPart": "ere",
+    "prefix": "w",
+    "suffix": "",
+    "distractors": [
+      "where",
+      "we're",
+      "wur"
+    ],
+    "sentence": "The cupcakes were ready to frost."
+  },
+  {
+    "word": "they",
+    "heartPart": "ey",
+    "prefix": "th",
+    "suffix": "",
+    "distractors": [
+      "thay",
+      "there",
+      "them"
+    ],
+    "sentence": "They loved the royal tea party."
+  },
+  {
+    "word": "want",
+    "heartPart": "a",
+    "prefix": "w",
+    "suffix": "nt",
+    "distractors": [
+      "wont",
+      "went",
+      "wunt"
+    ],
+    "sentence": "I want rainbow sprinkles on top."
+  },
+  {
+    "word": "have",
+    "heartPart": "ve",
+    "prefix": "ha",
+    "suffix": "",
+    "distractors": [
+      "hav",
+      "has",
+      "hive"
+    ],
+    "sentence": "We have fresh strawberries today."
+  },
+  {
+    "word": "who",
+    "heartPart": "who",
+    "prefix": "",
+    "suffix": "",
+    "distractors": [
+      "hoo",
+      "how",
+      "why"
+    ],
+    "sentence": "Who ordered the starlight waffle?"
+  },
+  {
+    "word": "look",
+    "heartPart": "oo",
+    "prefix": "l",
+    "suffix": "k",
+    "distractors": [
+      "luk",
+      "book",
+      "lock"
+    ],
+    "sentence": "Look at the frosting swirl!"
+  },
+  {
+    "word": "book",
+    "heartPart": "oo",
+    "prefix": "b",
+    "suffix": "k",
+    "distractors": [
+      "buk",
+      "look",
+      "back"
+    ],
+    "sentence": "Open the recipe book to page two."
+  },
+  {
+    "word": "said",
+    "heartPart": "ai",
+    "prefix": "s",
+    "suffix": "d",
+    "distractors": [
+      "sed",
+      "sad",
+      "sayed"
+    ],
+    "sentence": "The guest said the soup was yummy."
+  },
+  {
+    "word": "was",
+    "heartPart": "as",
+    "prefix": "w",
+    "suffix": "",
+    "distractors": [
+      "wuz",
+      "saw",
+      "has"
+    ],
+    "sentence": "The kitchen was bright and cozy."
+  },
+  {
+    "word": "what",
+    "heartPart": "a",
+    "prefix": "wh",
+    "suffix": "t",
+    "distractors": [
+      "wut",
+      "that",
+      "when"
+    ],
+    "sentence": "What shall we bake next?"
+  },
+  {
+    "word": "come",
+    "heartPart": "ome",
+    "prefix": "c",
+    "suffix": "",
+    "distractors": [
+      "cum",
+      "some",
+      "came"
+    ],
+    "sentence": "Come ring the service bell!"
+  },
+  {
+    "word": "some",
+    "heartPart": "ome",
+    "prefix": "s",
+    "suffix": "",
+    "distractors": [
+      "sum",
+      "come",
+      "same"
+    ],
+    "sentence": "Please pass some cinnamon."
+  },
+  {
+    "word": "does",
+    "heartPart": "oe",
+    "prefix": "d",
+    "suffix": "s",
+    "distractors": [
+      "duz",
+      "dose",
+      "done"
+    ],
+    "sentence": "Does the oven feel warm yet?"
+  },
+  {
+    "word": "friend",
+    "heartPart": "ie",
+    "prefix": "fr",
+    "suffix": "nd",
+    "distractors": [
+      "frend",
+      "fried",
+      "fiend"
+    ],
+    "sentence": "Share a cookie with your friend."
+  },
+  {
+    "word": "because",
+    "heartPart": "ause",
+    "prefix": "bec",
+    "suffix": "",
+    "distractors": [
+      "becuz",
+      "becase",
+      "beecuz"
+    ],
+    "sentence": "We cheer because the cake is done!"
+  }
+]

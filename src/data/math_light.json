@@ -1,0 +1,192 @@
+[
+  [
+    "Serve the 1st cupcake from the left.",
+    "1",
+    "line"
+  ],
+  [
+    "1 + ? = 10",
+    "9",
+    "10",
+    "7"
+  ],
+  [
+    "Serve the 2nd cupcake from the left.",
+    "2",
+    "line"
+  ],
+  [
+    "2 + ? = 10",
+    "8",
+    "9",
+    "6"
+  ],
+  [
+    "Serve the 3rd cupcake from the left.",
+    "3",
+    "line"
+  ],
+  [
+    "3 + ? = 10",
+    "7",
+    "8",
+    "5"
+  ],
+  [
+    "Serve the 4th cupcake from the left.",
+    "4",
+    "line"
+  ],
+  [
+    "4 + ? = 10",
+    "6",
+    "7",
+    "4"
+  ],
+  [
+    "Serve the 5th cupcake from the left.",
+    "5",
+    "line"
+  ],
+  [
+    "5 + ? = 10",
+    "5",
+    "6",
+    "3"
+  ],
+  [
+    "Serve the 6th cupcake from the left.",
+    "6",
+    "line"
+  ],
+  [
+    "6 + ? = 10",
+    "4",
+    "5",
+    "2"
+  ],
+  [
+    "Serve the 7th cupcake from the left.",
+    "7",
+    "line"
+  ],
+  [
+    "7 + ? = 10",
+    "3",
+    "4",
+    "1"
+  ],
+  [
+    "Serve the 8th cupcake from the left.",
+    "8",
+    "line"
+  ],
+  [
+    "8 + ? = 10",
+    "2",
+    "3",
+    "0"
+  ],
+  [
+    "Serve the 9th cupcake from the left.",
+    "9",
+    "line"
+  ],
+  [
+    "9 + ? = 10",
+    "1",
+    "2",
+    "10"
+  ],
+  [
+    "Serve the 10th cupcake from the left.",
+    "10",
+    "line"
+  ],
+  [
+    "10 + ? = 10",
+    "0",
+    "1",
+    "9"
+  ],
+  [
+    "Name the shape. ●",
+    "circle",
+    "triangle",
+    "square",
+    "rectangle",
+    "hexagon"
+  ],
+  [
+    "Name the shape. ▲",
+    "triangle",
+    "circle",
+    "square",
+    "rectangle",
+    "hexagon"
+  ],
+  [
+    "Name the shape. ■",
+    "square",
+    "circle",
+    "triangle",
+    "rectangle",
+    "hexagon"
+  ],
+  [
+    "Name the shape. ▬",
+    "rectangle",
+    "circle",
+    "triangle",
+    "square",
+    "hexagon"
+  ],
+  [
+    "Name the shape. ⬢",
+    "hexagon",
+    "circle",
+    "triangle",
+    "square",
+    "rectangle"
+  ],
+  [
+    "Name the shape. ⚽",
+    "sphere",
+    "cube",
+    "cylinder",
+    "cone"
+  ],
+  [
+    "Name the shape. 🎲",
+    "cube",
+    "sphere",
+    "cylinder",
+    "cone"
+  ],
+  [
+    "Name the shape. 🥫",
+    "cylinder",
+    "sphere",
+    "cube",
+    "cone"
+  ],
+  [
+    "Name the shape. 🍦",
+    "cone",
+    "sphere",
+    "cube",
+    "cylinder"
+  ],
+  [
+    "9 − 3 = ?",
+    "6",
+    "5",
+    "7"
+  ],
+  [
+    "4 + 5 = ?",
+    "9",
+    "8",
+    "10"
+  ]
+]
