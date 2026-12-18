@@ -6,6 +6,16 @@ export const answerVoice={
 import clipNames from '../clips.json'
 const files=import.meta.glob('../narration/*.mp3',{eager:true,query:'?url',import:'default'})
 const recordings=new Map(Object.entries(clipNames).map(([text,id])=>[text,files['../narration/'+id+'.mp3']]))
+const dynamicRecordings=new Map()
+export function registerDynamicClips(manifest){
+ if(!manifest||typeof manifest!=='object')return
+ for(const [text,url] of Object.entries(manifest)){
+  if(typeof url==='string'&&url.startsWith('https://'))dynamicRecordings.set(text,url)
+ }
+}
+export function hasAudioClip(text){
+ return Boolean(recordings.get(text)||dynamicRecordings.get(text))
+}
 let player,epoch=0,cleanup
 export function say(text,highlight){
  const generation=++epoch
@@ -24,7 +34,7 @@ export function say(text,highlight){
    settled=true
    if(index+1<parts.length)setTimeout(()=>read(index+1),370);else read(index+1)
   }
-  const url=recordings.get(t)
+  const url=recordings.get(t)||dynamicRecordings.get(t)
   if(!url||typeof Audio==='undefined'){next();return}
   try{
    player??=new Audio()

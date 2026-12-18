@@ -8,6 +8,7 @@ import '@fontsource/fredoka/latin-600.css'
 import '@fontsource/lilita-one/latin-400.css'
 import './style.css'
 import HumanitiesMastery from './HumanitiesMastery'
+import WeeklyPlanModal from './WeeklyPlanModal'
 import {science} from './science'
 import BuildAnswer from './BuildAnswer'
 import {pairs} from './pairs'
@@ -151,7 +152,7 @@ function App(){
  <button className="gold mastery-launch" onClick={()=>go('mastery')}>
  <strong>Humanities Mastery Exam</strong>
  <small>{d.humanitiesMastery?.active?'Resume exam · '+d.humanitiesMastery.active.answers.length+'/20':d.humanitiesMastery?.completed?.length?'View results or retake':'20 questions · Up to 500 XP'}</small>
- </button><div className="links">{['Test Kitchen','Boutique','My Book'].map((v,i)=><button key={i} onClick={()=>go(['test','shop','book'][i])}><span>{['🍳','🎁','📖'][i]}</span>{v}</button>)}</div>{(d.count>0||d.run)&&<button className="again" onClick={restart}>↻ Play again</button>}</section>:
+ </button><WeeklyPlanModal voice={d.voice}/><div className="links">{['Test Kitchen','Boutique','My Book'].map((v,i)=><button key={i} onClick={()=>go(['test','shop','book'][i])}><span>{['🍳','🎁','📖'][i]}</span>{v}</button>)}</div>{(d.count>0||d.run)&&<button className="again" onClick={restart}>↻ Play again</button>}</section>:
  <>
  <aside>{d.items.includes(3)&&'👑'}{d.items.includes(4)&&'🐰'}{d.items.includes(5)&&'🦦'}</aside>
  <section className="panel">
